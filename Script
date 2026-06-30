@@ -1,0 +1,3 @@
+-- RemoteEvent
+
+game:GetService("ReplicatedStorage").PlaceFoodOrder:FireServer({ "Seafood Boil" })
